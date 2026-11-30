@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-spy-shop",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Spy-Shop",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "spy-shop",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-spy-shop.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/spy-shop"
+}
