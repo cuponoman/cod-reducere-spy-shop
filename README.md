@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Cuvinte cheie: [cod reducere Spy Shop](https://cuponoman.ro/magazin/spy-shop), [voucher Spy Shop](https://cuponoman.ro/magazin/spy-shop), [cupon Spy Shop](https://cuponoman.ro/magazin/spy-shop), [cod promotional Spy Shop](https://cuponoman.ro/magazin/spy-shop) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cupon, cod promotional, cod reducere, [voucher Spy Shop](https://cuponoman.ro/magazin/spy-shop) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
